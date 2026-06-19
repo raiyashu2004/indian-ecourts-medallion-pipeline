@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+selenium
+pandas
+pyarrow
+boto3
+dbt-core
+dbt-duckdb
+duckdb
+great_expectations
+apache-airflow
+ddddocr

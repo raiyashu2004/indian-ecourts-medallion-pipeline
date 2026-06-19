@@ -1,0 +1,9 @@
+raw_court_name,canonical_court_name,court_id,district,state
+"High Court of Karnataka","High Court of Karnataka",1,"Bangalore","Karnataka"
+"Karnataka HC","High Court of Karnataka",1,"Bangalore","Karnataka"
+"ALLAHABAD","District Court Allahabad",2,"Prayagraj","Uttar Pradesh"
+"Allahabad","District Court Allahabad",2,"Prayagraj","Uttar Pradesh"
+"Prayagraj (Allahabad)","District Court Allahabad",2,"Prayagraj","Uttar Pradesh"
+"ILC Allahabad","District Court Allahabad",2,"Prayagraj","Uttar Pradesh"
+"Delhi High Court","Delhi High Court",3,"New Delhi","Delhi"
+"High Court of Delhi","Delhi High Court",3,"New Delhi","Delhi"

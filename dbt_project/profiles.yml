@@ -1,0 +1,7 @@
+njdg_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/njdg_warehouse.duckdb
+      threads: 1

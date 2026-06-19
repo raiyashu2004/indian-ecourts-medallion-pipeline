@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: main
+    tables:
+      - name: raw_cases
+        description: "Append-only raw case data from eCourts"
+        meta:
+          external_location: "../data/bronze/raw_cases/*/*.parquet"
+      - name: raw_pendency_agg
+        description: "Daily state-level pendency stats from NJDG"
+        meta:
+          external_location: "../data/bronze/raw_pendency_agg/*/*.parquet"

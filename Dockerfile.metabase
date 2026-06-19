@@ -1,0 +1,18 @@
+FROM eclipse-temurin:21-jre-jammy
+
+# Install basic dependencies needed by Metabase
+RUN apt-get update && apt-get install -y wget curl bash fontconfig \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create a non-root user for security
+RUN useradd -m -s /bin/bash metabase
+WORKDIR /app
+RUN chown metabase:metabase /app
+USER metabase
+
+# Download the latest open-source Metabase jar
+RUN wget https://downloads.metabase.com/latest/metabase.jar -O /app/metabase.jar
+
+# Set the port and run command
+ENV MB_JETTY_PORT=3000
+CMD ["java", "-jar", "/app/metabase.jar"]
